@@ -18,3 +18,11 @@ def is_valid_code(code):
     if "" in code :
         return False
     return True
+def member_discount(visit):
+    
+    if visit >=6 :
+        dis_count=10
+        return dis_count 
+    else:
+        dis_count=0
+        return dis_count
