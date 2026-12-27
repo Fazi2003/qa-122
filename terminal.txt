@@ -1,0 +1,1433 @@
+$ git remote set-url origin https://github.com/Fazi2003/qa-122.git
+fatal: not a git repository (or any of the parent directories): .git
+
+S7-8@SITE7-8 UCRT64 ~/Desktop
+$ git remote set-url origin https://github.com/Fazi2003/qa-122.git
+fatal: not a git repository (or any of the parent directories): .git
+
+S7-8@SITE7-8 UCRT64 ~/Desktop
+$ git clone https://github.com/Fazi2003/qa-122.git
+Cloning into 'qa-122'...
+warning: You appear to have cloned an empty repository.
+
+S7-8@SITE7-8 UCRT64 ~/Desktop
+$ cd qa-122
+
+S7-8@SITE7-8 UCRT64 ~/Desktop/qa-122 (main)
+$ git remote set-url origin https://github.com/Fazi2003/qa-122.git
+
+S7-8@SITE7-8 UCRT64 ~/Desktop/qa-122 (main)
+$ git config user.name faezeh
+
+S7-8@SITE7-8 UCRT64 ~/Desktop/qa-122 (main)
+$ git push _u origin -all
+error: did you mean `--all` (with two dashes)?
+
+S7-8@SITE7-8 UCRT64 ~/Desktop/qa-122 (main)
+$ git push _u origin --all
+fatal: --all can't be combined with refspecs
+
+S7-8@SITE7-8 UCRT64 ~/Desktop/qa-122 (main)
+$ git push -u origin -all
+error: did you mean `--all` (with two dashes)?
+
+S7-8@SITE7-8 UCRT64 ~/Desktop/qa-122 (main)
+$ git push -u origin --all
+info: please complete authentication in your browser...
+No refs in common and none specified; doing nothing.
+Perhaps you should specify a branch.
+Everything up-to-date
+
+S7-8@SITE7-8 UCRT64 ~/Desktop/qa-122 (main)
+$ git push -u origin --all
+No refs in common and none specified; doing nothing.
+Perhaps you should specify a branch.
+Everything up-to-date
+
+S7-8@SITE7-8 UCRT64 ~/Desktop/qa-122 (main)
+$ git add README.md 
+
+S7-8@SITE7-8 UCRT64 ~/Desktop/qa-122 (main)
+$ git commit "sakht readme file"
+error: pathspec 'sakht readme file' did not match any file(s) known to git
+
+S7-8@SITE7-8 UCRT64 ~/Desktop/qa-122 (main)
+$ git commit -m "sakht readme file"
+Author identity unknown
+
+*** Please tell me who you are.
+
+Run
+
+  git config --global user.email "you@example.com"
+  git config --global user.name "Your Name"
+
+to set your account's default identity.
+Omit --global to set the identity only in this repository.
+
+fatal: unable to auto-detect email address (got 'S7-8@SITE7-8.(none)')
+
+S7-8@SITE7-8 UCRT64 ~/Desktop/qa-122 (main)
+$ git config user.email faezehkeramati82@gmail.com
+
+S7-8@SITE7-8 UCRT64 ~/Desktop/qa-122 (main)
+$ git commit -m "sakht readme file"
+[main (root-commit) 5f85105] sakht readme file
+ 1 file changed, 3 insertions(+)
+ create mode 100644 README.md
+
+S7-8@SITE7-8 UCRT64 ~/Desktop/qa-122 (main)
+$ git -c br
+branch.   browser.  
+
+S7-8@SITE7-8 UCRT64 ~/Desktop/qa-122 (main)
+$ git -c br
+branch.   browser.  
+
+S7-8@SITE7-8 UCRT64 ~/Desktop/qa-122 (main)
+$ git -c br
+branch.   browser.  
+
+S7-8@SITE7-8 UCRT64 ~/Desktop/qa-122 (main)
+$ git -c branch feature/122-tests
+error: key does not contain a section: branch
+fatal: unable to parse command-line config
+
+S7-8@SITE7-8 UCRT64 ~/Desktop/qa-122 (main)
+$ git branch -c feature/122-tests
+
+S7-8@SITE7-8 UCRT64 ~/Desktop/qa-122 (main)
+$ git switch feature/122-tests 
+Switched to branch 'feature/122-tests'
+Your branch is based on 'origin/main', but the upstream is gone.
+  (use "git branch --unset-upstream" to fixup)
+
+S7-8@SITE7-8 UCRT64 ~/Desktop/qa-122 (feature/122-tests)
+$ git branch --unset-upstream
+
+S7-8@SITE7-8 UCRT64 ~/Desktop/qa-122 (feature/122-tests)
+$ git add parking.py
+
+S7-8@SITE7-8 UCRT64 ~/Desktop/qa-122 (feature/122-tests)
+$ git commit -m "sakht faile parking"
+[feature/122-tests 0ab546d] sakht faile parking
+ 1 file changed, 20 insertions(+)
+ create mode 100644 parking.py
+
+S7-8@SITE7-8 UCRT64 ~/Desktop/qa-122 (feature/122-tests)
+$ git add test_discount.py test_parking.py parking.py 
+
+S7-8@SITE7-8 UCRT64 ~/Desktop/qa-122 (feature/122-tests)
+$ git commit -m "test'
+> git commit -m "test"
+> qw
+> exit
+> ef discount_54 ():
+>     assert member_discount(0)==0
+> 
+> exit()
+> ^C
+
+S7-8@SITE7-8 UCRT64 ~/Desktop/qa-122 (feature/122-tests)
+$ git commit -m "test"
+[feature/122-tests 4139f5b] test
+ 3 files changed, 66 insertions(+), 1 deletion(-)
+ create mode 100644 test_discount.py
+ create mode 100644 test_parking.py
+
+S7-8@SITE7-8 UCRT64 ~/Desktop/qa-122 (feature/122-tests)
+$ git add README.md 
+
+S7-8@SITE7-8 UCRT64 ~/Desktop/qa-122 (feature/122-tests)
+$ git commit -m "readme akhar"
+[feature/122-tests 5504ec1] readme akhar
+ 1 file changed, 3 insertions(+), 1 deletion(-)
+
+S7-8@SITE7-8 UCRT64 ~/Desktop/qa-122 (feature/122-tests)
+$ git add docs/parking_flow.md
+
+S7-8@SITE7-8 UCRT64 ~/Desktop/qa-122 (feature/122-tests)
+$ git commit -m "docs akhar"
+[feature/122-tests d75d5e1] docs akhar
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+ create mode 100644 docs/parking_flow.md
+
+S7-8@SITE7-8 UCRT64 ~/Desktop/qa-122 (feature/122-tests)
+$ git push -u origin --all
+Enumerating objects: 18, done.
+Counting objects: 100% (18/18), done.
+Delta compression using up to 16 threads
+Compressing objects: 100% (15/15), done.
+Writing objects: 100% (18/18), 2.10 KiB | 2.10 MiB/s, done.
+Total 18 (delta 3), reused 0 (delta 0), pack-reused 0 (from 0)
+remote: Resolving deltas: 100% (3/3), done.
+To https://github.com/Fazi2003/qa-122.git
+ * [new branch]      feature/122-tests -> feature/122-tests
+ * [new branch]      main -> main
+branch 'feature/122-tests' set up to track 'origin/feature/122-tests'.
+branch 'main' set up to track 'origin/main'.
+
+S7-8@SITE7-8 UCRT64 ~/Desktop/qa-122 (feature/122-tests)
+$ git push -u origin --all
+To https://github.com/Fazi2003/qa-122.git
+ ! [rejected]        main -> main (fetch first)
+branch 'feature/122-tests' set up to track 'origin/feature/122-tests'.
+error: failed to push some refs to 'https://github.com/Fazi2003/qa-122.git'
+hint: Updates were rejected because the remote contains work that you do not
+hint: have locally. This is usually caused by another repository pushing to
+hint: the same ref. If you want to integrate the remote changes, use
+hint: 'git pull' before pushing again.
+hint: See the 'Note about fast-forwards' in 'git push --help' for details.
+
+S7-8@SITE7-8 UCRT64 ~/Desktop/qa-122 (feature/122-tests)
+$ git pull
+remote: Enumerating objects: 1, done.
+remote: Counting objects: 100% (1/1), done.
+remote: Total 1 (delta 0), reused 0 (delta 0), pack-reused 0 (from 0)
+Unpacking objects: 100% (1/1), 894 bytes | 447.00 KiB/s, done.
+From https://github.com/Fazi2003/qa-122
+   5f85105..a7bbd71  main       -> origin/main
+Already up to date.
+
+S7-8@SITE7-8 UCRT64 ~/Desktop/qa-122 (feature/122-tests)
+$
+
+S7-8@SITE7-8 UCRT64 ~/Desktop
+$
+
+S7-8@SITE7-8 UCRT64 ~/Desktop
+$
+
+S7-8@SITE7-8 UCRT64 ~/Desktop
+$ git remote set-url origin https://github.com/Fazi2003/qa-122.git
+fatal: not a git repository (or any of the parent directories): .git
+
+S7-8@SITE7-8 UCRT64 ~/Desktop
+$ git remote set-url origin https://github.com/Fazi2003/qa-122.git
+fatal: not a git repository (or any of the parent directories): .git
+
+S7-8@SITE7-8 UCRT64 ~/Desktop
+$ git clone https://github.com/Fazi2003/qa-122.git
+Cloning into 'qa-122'...
+warning: You appear to have cloned an empty repository.
+
+S7-8@SITE7-8 UCRT64 ~/Desktop
+$ cd qa-122
+
+S7-8@SITE7-8 UCRT64 ~/Desktop/qa-122 (main)
+$ git remote set-url origin https://github.com/Fazi2003/qa-122.git
+
+S7-8@SITE7-8 UCRT64 ~/Desktop/qa-122 (main)
+$ git config user.name faezeh
+
+S7-8@SITE7-8 UCRT64 ~/Desktop/qa-122 (main)
+$ git push _u origin -all
+error: did you mean `--all` (with two dashes)?
+
+S7-8@SITE7-8 UCRT64 ~/Desktop/qa-122 (main)
+$ git push _u origin --all
+fatal: --all can't be combined with refspecs
+
+S7-8@SITE7-8 UCRT64 ~/Desktop/qa-122 (main)
+$ git push -u origin -all
+error: did you mean `--all` (with two dashes)?
+
+S7-8@SITE7-8 UCRT64 ~/Desktop/qa-122 (main)
+$ git push -u origin --all
+info: please complete authentication in your browser...
+No refs in common and none specified; doing nothing.
+Perhaps you should specify a branch.
+Everything up-to-date
+
+S7-8@SITE7-8 UCRT64 ~/Desktop/qa-122 (main)
+$ git push -u origin --all
+No refs in common and none specified; doing nothing.
+Perhaps you should specify a branch.
+Everything up-to-date
+
+S7-8@SITE7-8 UCRT64 ~/Desktop/qa-122 (main)
+$ git add README.md 
+
+S7-8@SITE7-8 UCRT64 ~/Desktop/qa-122 (main)
+$ git commit "sakht readme file"
+error: pathspec 'sakht readme file' did not match any file(s) known to git
+
+S7-8@SITE7-8 UCRT64 ~/Desktop/qa-122 (main)
+$ git commit -m "sakht readme file"
+Author identity unknown
+
+*** Please tell me who you are.
+
+Run
+
+  git config --global user.email "you@example.com"
+  git config --global user.name "Your Name"
+
+to set your account's default identity.
+Omit --global to set the identity only in this repository.
+
+fatal: unable to auto-detect email address (got 'S7-8@SITE7-8.(none)')
+
+S7-8@SITE7-8 UCRT64 ~/Desktop/qa-122 (main)
+$ git config user.email faezehkeramati82@gmail.com
+
+S7-8@SITE7-8 UCRT64 ~/Desktop/qa-122 (main)
+$ git commit -m "sakht readme file"
+[main (root-commit) 5f85105] sakht readme file
+ 1 file changed, 3 insertions(+)
+ create mode 100644 README.md
+
+S7-8@SITE7-8 UCRT64 ~/Desktop/qa-122 (main)
+$ git -c br
+branch.   browser.  
+
+S7-8@SITE7-8 UCRT64 ~/Desktop/qa-122 (main)
+$ git -c br
+branch.   browser.  
+
+S7-8@SITE7-8 UCRT64 ~/Desktop/qa-122 (main)
+$ git -c br
+branch.   browser.  
+
+S7-8@SITE7-8 UCRT64 ~/Desktop/qa-122 (main)
+$ git -c branch feature/122-tests
+error: key does not contain a section: branch
+fatal: unable to parse command-line config
+
+S7-8@SITE7-8 UCRT64 ~/Desktop/qa-122 (main)
+$ git branch -c feature/122-tests
+
+S7-8@SITE7-8 UCRT64 ~/Desktop/qa-122 (main)
+$ git switch feature/122-tests 
+Switched to branch 'feature/122-tests'
+Your branch is based on 'origin/main', but the upstream is gone.
+  (use "git branch --unset-upstream" to fixup)
+
+S7-8@SITE7-8 UCRT64 ~/Desktop/qa-122 (feature/122-tests)
+$ git branch --unset-upstream
+
+S7-8@SITE7-8 UCRT64 ~/Desktop/qa-122 (feature/122-tests)
+$ git add parking.py
+
+S7-8@SITE7-8 UCRT64 ~/Desktop/qa-122 (feature/122-tests)
+$ git commit -m "sakht faile parking"
+[feature/122-tests 0ab546d] sakht faile parking
+ 1 file changed, 20 insertions(+)
+ create mode 100644 parking.py
+
+S7-8@SITE7-8 UCRT64 ~/Desktop/qa-122 (feature/122-tests)
+$ git add test_discount.py test_parking.py parking.py 
+
+S7-8@SITE7-8 UCRT64 ~/Desktop/qa-122 (feature/122-tests)
+$ git commit -m "test'
+> git commit -m "test"
+> qw
+> exit
+> ef discount_54 ():
+>     assert member_discount(0)==0
+> 
+> exit()
+> ^C
+
+S7-8@SITE7-8 UCRT64 ~/Desktop/qa-122 (feature/122-tests)
+$ git commit -m "test"
+[feature/122-tests 4139f5b] test
+ 3 files changed, 66 insertions(+), 1 deletion(-)
+ create mode 100644 test_discount.py
+ create mode 100644 test_parking.py
+
+S7-8@SITE7-8 UCRT64 ~/Desktop/qa-122 (feature/122-tests)
+$ git add README.md 
+
+S7-8@SITE7-8 UCRT64 ~/Desktop/qa-122 (feature/122-tests)
+$ git commit -m "readme akhar"
+[feature/122-tests 5504ec1] readme akhar
+ 1 file changed, 3 insertions(+), 1 deletion(-)
+
+S7-8@SITE7-8 UCRT64 ~/Desktop/qa-122 (feature/122-tests)
+$ git add docs/parking_flow.md
+
+S7-8@SITE7-8 UCRT64 ~/Desktop/qa-122 (feature/122-tests)
+$ git commit -m "docs akhar"
+[feature/122-tests d75d5e1] docs akhar
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+ create mode 100644 docs/parking_flow.md
+
+S7-8@SITE7-8 UCRT64 ~/Desktop/qa-122 (feature/122-tests)
+$ git push -u origin --all
+Enumerating objects: 18, done.
+Counting objects: 100% (18/18), done.
+Delta compression using up to 16 threads
+Compressing objects: 100% (15/15), done.
+Writing objects: 100% (18/18), 2.10 KiB | 2.10 MiB/s, done.
+Total 18 (delta 3), reused 0 (delta 0), pack-reused 0 (from 0)
+remote: Resolving deltas: 100% (3/3), done.
+To https://github.com/Fazi2003/qa-122.git
+ * [new branch]      feature/122-tests -> feature/122-tests
+ * [new branch]      main -> main
+branch 'feature/122-tests' set up to track 'origin/feature/122-tests'.
+branch 'main' set up to track 'origin/main'.
+
+S7-8@SITE7-8 UCRT64 ~/Desktop/qa-122 (feature/122-tests)
+$ git push -u origin --all
+To https://github.com/Fazi2003/qa-122.git
+ ! [rejected]        main -> main (fetch first)
+branch 'feature/122-tests' set up to track 'origin/feature/122-tests'.
+error: failed to push some refs to 'https://github.com/Fazi2003/qa-122.git'
+hint: Updates were rejected because the remote contains work that you do not
+hint: have locally. This is usually caused by another repository pushing to
+hint: the same ref. If you want to integrate the remote changes, use
+hint: 'git pull' before pushing again.
+hint: See the 'Note about fast-forwards' in 'git push --help' for details.
+
+S7-8@SITE7-8 UCRT64 ~/Desktop/qa-122 (feature/122-tests)
+$ git pull
+remote: Enumerating objects: 1, done.
+remote: Counting objects: 100% (1/1), done.
+remote: Total 1 (delta 0), reused 0 (delta 0), pack-reused 0 (from 0)
+Unpacking objects: 100% (1/1), 894 bytes | 447.00 KiB/s, done.
+From https://github.com/Fazi2003/qa-122
+   5f85105..a7bbd71  main       -> origin/main
+Already up to date.
+
+S7-8@SITE7-8 UCRT64 ~/Desktop/qa-122 (feature/122-tests)
+$
+
+S7-8@SITE7-8 UCRT64 ~/Desktop/qa-122 (feature/122-tests)
+$
+
+S7-8@SITE7-8 UCRT64 ~/Desktop/qa-122 (feature/122-tests)
+$ git add te
+terminal.txt      test_discount.py  
+
+S7-8@SITE7-8 UCRT64 ~/Desktop/qa-122 (feature/122-tests)
+$ git add test_discount.py 
+
+S7-8@SITE7-8 UCRT64 ~/Desktop/qa-122 (feature/122-tests)
+$ git commit -m "final"
+[feature/122-tests 1713540] final
+ 1 file changed, 4 insertions(+), 4 deletions(-)
+
+S7-8@SITE7-8 UCRT64 ~/Desktop/qa-122 (feature/122-tests)
+$ git pull
+Already up to date.
+
+S7-8@SITE7-8 UCRT64 ~/Desktop/qa-122 (feature/122-tests)
+$ git push -u origin --all
+Enumerating objects: 5, done.
+Counting objects: 100% (5/5), done.
+Delta compression using up to 16 threads
+Compressing objects: 100% (3/3), done.
+Writing objects: 100% (3/3), 298 bytes | 298.00 KiB/s, done.
+Total 3 (delta 2), reused 0 (delta 0), pack-reused 0 (from 0)
+remote: Resolving deltas: 100% (2/2), completed with 2 local objects.
+To https://github.com/Fazi2003/qa-122.git
+   d75d5e1..1713540  feature/122-tests -> feature/122-tests
+ ! [rejected]        main -> main (non-fast-forward)
+branch 'feature/122-tests' set up to track 'origin/feature/122-tests'.
+error: failed to push some refs to 'https://github.com/Fazi2003/qa-122.git'
+hint: Updates were rejected because a pushed branch tip is behind its remote
+hint: counterpart. If you want to integrate the remote changes, use 'git pull'
+hint: before pushing again.
+hint: See the 'Note about fast-forwards' in 'git push --help' for details.
+
+S7-8@SITE7-8 UCRT64 ~/Desktop/qa-122 (feature/122-tests)
+$ git switch main
+Switched to branch 'main'
+Your branch is behind 'origin/main' by 5 commits, and can be fast-forwarded.
+  (use "git pull" to update your local branch)
+
+S7-8@SITE7-8 UCRT64 ~/Desktop/qa-122 (main)
+$ git merge feature/122-tests 
+Updating 5f85105..1713540
+Fast-forward
+ README.md            |  4 +++-
+ docs/parking_flow.md |  0
+ parking.py           | 28 ++++++++++++++++++++++++++++
+ test_discount.py     | 14 ++++++++++++++
+ test_parking.py      | 43 +++++++++++++++++++++++++++++++++++++++++++
+ 5 files changed, 88 insertions(+), 1 deletion(-)
+ create mode 100644 docs/parking_flow.md
+ create mode 100644 parking.py
+ create mode 100644 test_discount.py
+ create mode 100644 test_parking.py
+
+S7-8@SITE7-8 UCRT64 ~/Desktop/qa-122 (main)
+$ git push -u origin --all
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+PS C:\Users\S7-8\Desktop> & "C:/Program Files/mingw64/bin/python.exe"
+Python 3.9.13 (main, May 19 2022, 07:22:26)  [GCC 11.3.0 64 bit (AMD64)] on win32
+Type "help", "copyright", "credits" or "license" for more information.
+KeyboardInterrupt
+Use exit() or Ctrl-Z plus Return to exit
+>>> qw
+Traceback (most recent call last):
+  File "<stdin>", line 1, in <module>
+KeyboardInterrupt
+>>> exit()
+PS C:\Users\S7-8\Desktop>
+PS C:\Users\S7-8\Desktop>
+PS C:\Users\S7-8\Desktop> & "C:/Program Files/mingw64/bin/python.exe" c:/Users/S7-8/Desktop/qa-122/test_parking.py
+Traceback (most recent call last):
+  File "c:\Users\S7-8\Desktop\qa-122\test_parking.py", line 1, in <module>
+    import parking_fee
+platform win32 -- Python 3.14.4, pytest-9.2.0, pluggy-1.7.0
+rootdir: C:\Users\S7-8\Desktop
+collected 0 items                                                                                                                                                                    
+
+============================================================================== no tests ran in 0.02s =============================================================================== 
+ERROR: file or directory not found: test_parking
+
+PS C:\Users\S7-8\Desktop> & "C:/Program Files/mingw64/bin/python.exe" c:/Users/S7-8/Desktop/qa-122/test_parking.py
+PS C:\Users\S7-8\Desktop> & "C:/Program Files/mingw64/bin/python.exe" c:/Users/S7-8/Desktop/qa-122/test_parking.py
+PS C:\Users\S7-8\Desktop> pytest test_parking
+=============================================================================== test session starts ================================================================================ 
+platform win32 -- Python 3.14.4, pytest-9.2.0, pluggy-1.7.0
+rootdir: C:\Users\S7-8\Desktop
+collected 0 items                                                                                                                                                                    
+
+============================================================================== no tests ran in 0.02s =============================================================================== 
+
+PS C:\Users\S7-8\Desktop> pytest test_parking_fee
+=============================================================================== test session starts ================================================================================ 
+platform win32 -- Python 3.14.4, pytest-9.2.0, pluggy-1.7.0
+rootdir: C:\Users\S7-8\Desktop
+collected 0 items                                                                                                                                                                    
+
+============================================================================== no tests ran in 0.01s =============================================================================== 
+
+PS C:\Users\S7-8\Desktop> pytest test_parking_fee
+=============================================================================== test session starts ================================================================================ 
+platform win32 -- Python 3.14.4, pytest-9.2.0, pluggy-1.7.0
+rootdir: C:\Users\S7-8\Desktop
+collected 0 items                                                                                                                                                                    
+
+============================================================================== no tests ran in 0.02s =============================================================================== 
+
+PS C:\Users\S7-8\Desktop> pytest test_parking.py 
+=============================================================================== test session starts ================================================================================ 
+platform win32 -- Python 3.14.4, pytest-9.2.0, pluggy-1.7.0
+rootdir: C:\Users\S7-8\Desktop
+collected 0 items                                                                                                                                                                    
+
+============================================================================== no tests ran in 0.02s =============================================================================== 
+
+PS C:\Users\S7-8\Desktop> pytest test_parking.py
+=============================================================================== test session starts ================================================================================ 
+platform win32 -- Python 3.14.4, pytest-9.2.0, pluggy-1.7.0
+rootdir: C:\Users\S7-8\Desktop
+collected 0 items                                                                                                                                                                    
+
+============================================================================== no tests ran in 0.02s =============================================================================== 
+
+PS C:\Users\S7-8\Desktop> pytest test_parking.py
+=============================================================================== test session starts ================================================================================ 
+platform win32 -- Python 3.14.4, pytest-9.2.0, pluggy-1.7.0
+rootdir: C:\Users\S7-8\Desktop
+collected 0 items                                                                                                                                                                    
+
+============================================================================== no tests ran in 0.01s =============================================================================== 
+ERROR: file or directory not found: test_parking.py
+
+PS C:\Users\S7-8\Desktop> pytest
+=============================================================================== test session starts ================================================================================
+platform win32 -- Python 3.14.4, pytest-9.2.0, pluggy-1.7.0
+rootdir: C:\Users\S7-8\Desktop
+collected 7 items
+
+qa-122\test_parking.py ....FF.                                                                                                                                                [100%]
+
+===================================================================================== FAILURES ===================================================================================== 
+_______________________________________________________________________________ test_parking_fee_104 _______________________________________________________________________________ 
+
+    def test_parking_fee_104():
+>       assert parking_fee(5)==10
+E       assert 6 == 10
+E        +  where 6 = parking_fee(5)
+
+qa-122\test_parking.py:15: AssertionError
+_______________________________________________________________________________ test_parking_fee_105 _______________________________________________________________________________ 
+>       assert parking_fee(6)==10
+E       assert 8 == 10
+E        +  where 8 = parking_fee(6)
+
+qa-122\test_parking.py:18: AssertionError
+============================================================================= short test summary info ============================================================================== 
+FAILED qa-122/test_parking.py::test_parking_fee_104 - assert 6 == 10
+FAILED qa-122/test_parking.py::test_parking_fee_105 - assert 8 == 10
+PS C:\Users\S7-8\Desktop>
+PS C:\Users\S7-8\Desktop> pytest
+=============================================================================== test session starts ================================================================================ 
+platform win32 -- Python 3.14.4, pytest-9.2.0, pluggy-1.7.0
+rootdir: C:\Users\S7-8\Desktop
+collected 7 items                                                                                                                                                                    
+
+qa-122\test_parking.py .......                                                                                                                                                [100%] 
+
+================================================================================ 7 passed in 0.03s ================================================================================= 
+PS C:\Users\S7-8\Desktop> pytest
+=============================================================================== test session starts ================================================================================
+platform win32 -- Python 3.14.4, pytest-9.2.0, pluggy-1.7.0
+rootdir: C:\Users\S7-8\Desktop
+collected 8 items                                                                                                                                                                    
+
+qa-122\test_parking.py .......F                                                                                                                                               [100%]
+
+===================================================================================== FAILURES ===================================================================================== 
+______________________________________________________________________________ test_is_valid_code_11 _______________________________________________________________________________ 
+
+    def test_is_valid_code_11():
+>       assert is_valid_code(1234567)
+               ^^^^^^^^^^^^^^^^^^^^^^
+
+qa-122\test_parking.py:27:
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _  
+
+
+    def is_valid_code(code):
+>       if len(code)< min_len:
+           ^^^^^^^^^
+E       TypeError: object of type 'int' has no len()
+
+qa-122\parking.py:14: TypeError
+============================================================================= short test summary info ============================================================================== 
+FAILED qa-122/test_parking.py::test_is_valid_code_11 - TypeError: object of type 'int' has no len()
+=========================================================================== 1 failed, 7 passed in 0.07s ============================================================================ 
+PS C:\Users\S7-8\Desktop> pytest
+=============================================================================== test session starts ================================================================================
+platform win32 -- Python 3.14.4, pytest-9.2.0, pluggy-1.7.0
+rootdir: C:\Users\S7-8\Desktop
+collected 8 items                                                                                                                                                                    
+
+qa-122\test_parking.py .......F                                                                                                                                               [100%]
+
+===================================================================================== FAILURES ===================================================================================== 
+
+    def test_is_valid_code_11():
+>       assert is_valid_code("1234567")
+E       AssertionError: assert False
+E        +  where False = is_valid_code('1234567')
+
+qa-122\test_parking.py:27: AssertionError
+============================================================================= short test summary info ============================================================================== 
+FAILED qa-122/test_parking.py::test_is_valid_code_11 - AssertionError: assert False
+=========================================================================== 1 failed, 7 passed in 0.06s ============================================================================ 
+PS C:\Users\S7-8\Desktop> pytest
+=============================================================================== test session starts ================================================================================
+platform win32 -- Python 3.14.4, pytest-9.2.0, pluggy-1.7.0
+rootdir: C:\Users\S7-8\Desktop
+collected 8 items                                                                                                                                                                    
+
+qa-122\test_parking.py .......F                                                                                                                                               [100%]
+
+===================================================================================== FAILURES ===================================================================================== 
+
+    def test_is_valid_code_11():
+>       assert is_valid_code("123456789")
+E       AssertionError: assert False
+E        +  where False = is_valid_code('123456789')
+
+qa-122\test_parking.py:27: AssertionError
+============================================================================= short test summary info ============================================================================== 
+FAILED qa-122/test_parking.py::test_is_valid_code_11 - AssertionError: assert False
+=========================================================================== 1 failed, 7 passed in 0.10s ============================================================================ 
+PS C:\Users\S7-8\Desktop> pytest
+=============================================================================== test session starts ================================================================================
+platform win32 -- Python 3.14.4, pytest-9.2.0, pluggy-1.7.0
+rootdir: C:\Users\S7-8\Desktop
+collected 8 items
+
+qa-122\test_parking.py .......F                                                                                                                                               [100%]
+
+===================================================================================== FAILURES ===================================================================================== 
+
+    def test_is_valid_code_11():
+>       assert is_valid_code("0123456789")
+E       AssertionError: assert False
+E        +  where False = is_valid_code('0123456789')
+
+qa-122\test_parking.py:27: AssertionError
+============================================================================= short test summary info ============================================================================== 
+FAILED qa-122/test_parking.py::test_is_valid_code_11 - AssertionError: assert False
+=========================================================================== 1 failed, 7 passed in 0.07s ============================================================================ 
+PS C:\Users\S7-8\Desktop> pytest
+=============================================================================== test session starts ================================================================================
+platform win32 -- Python 3.14.4, pytest-9.2.0, pluggy-1.7.0
+rootdir: C:\Users\S7-8\Desktop
+collected 8 items                                                                                                                                                                    
+
+qa-122\test_parking.py .......F                                                                                                                                               [100%]
+
+===================================================================================== FAILURES ===================================================================================== 
+
+    def test_is_valid_code_11():
+>       assert is_valid_code('0123456789')
+E       AssertionError: assert False
+E        +  where False = is_valid_code('0123456789')
+
+qa-122\test_parking.py:27: AssertionError
+============================================================================= short test summary info ============================================================================== 
+FAILED qa-122/test_parking.py::test_is_valid_code_11 - AssertionError: assert False
+=========================================================================== 1 failed, 7 passed in 0.07s ============================================================================ 
+PS C:\Users\S7-8\Desktop> pytest
+=============================================================================== test session starts ================================================================================
+platform win32 -- Python 3.14.4, pytest-9.2.0, pluggy-1.7.0
+rootdir: C:\Users\S7-8\Desktop
+collected 8 items
+
+qa-122\test_parking.py .......F                                                                                                                                               [100%]
+
+===================================================================================== FAILURES ===================================================================================== 
+
+    def test_is_valid_code_11():
+>       assert is_valid_code(abcdefghi)
+                             ^^^^^^^^^
+E       NameError: name 'abcdefghi' is not defined
+
+qa-122\test_parking.py:27: NameError
+============================================================================= short test summary info ============================================================================== 
+FAILED qa-122/test_parking.py::test_is_valid_code_11 - NameError: name 'abcdefghi' is not defined
+=========================================================================== 1 failed, 7 passed in 0.07s ============================================================================ 
+PS C:\Users\S7-8\Desktop> pytest
+=============================================================================== test session starts ================================================================================
+platform win32 -- Python 3.14.4, pytest-9.2.0, pluggy-1.7.0
+rootdir: C:\Users\S7-8\Desktop
+collected 8 items                                                                                                                                                                    
+
+qa-122\test_parking.py .......F                                                                                                                                               [100%]
+
+===================================================================================== FAILURES ===================================================================================== 
+
+    def test_is_valid_code_11():
+>       assert is_valid_code(abcdefghig)
+                             ^^^^^^^^^^
+E       NameError: name 'abcdefghig' is not defined
+
+qa-122\test_parking.py:27: NameError
+============================================================================= short test summary info ============================================================================== 
+FAILED qa-122/test_parking.py::test_is_valid_code_11 - NameError: name 'abcdefghig' is not defined
+=========================================================================== 1 failed, 7 passed in 0.07s ============================================================================ 
+PS C:\Users\S7-8\Desktop> pytest
+=============================================================================== test session starts ================================================================================
+platform win32 -- Python 3.14.4, pytest-9.2.0, pluggy-1.7.0
+rootdir: C:\Users\S7-8\Desktop
+collected 8 items
+
+qa-122\test_parking.py .......F                                                                                                                                               [100%]
+
+===================================================================================== FAILURES ===================================================================================== 
+
+    def test_is_valid_code_11():
+>       assert is_valid_code(a=123*2)
+               ^^^^^^^^^^^^^^^^^^^^^^
+E       TypeError: is_valid_code() got an unexpected keyword argument 'a'
+
+qa-122\test_parking.py:27: TypeError
+============================================================================= short test summary info ============================================================================== 
+FAILED qa-122/test_parking.py::test_is_valid_code_11 - TypeError: is_valid_code() got an unexpected keyword argument 'a'
+=========================================================================== 1 failed, 7 passed in 0.07s ============================================================================ 
+PS C:\Users\S7-8\Desktop> pytest
+=============================================================================== test session starts ================================================================================
+platform win32 -- Python 3.14.4, pytest-9.2.0, pluggy-1.7.0
+rootdir: C:\Users\S7-8\Desktop
+collected 8 items                                                                                                                                                                    
+
+qa-122\test_parking.py .......F                                                                                                                                               [100%]
+
+===================================================================================== FAILURES ===================================================================================== 
+______________________________________________________________________________ test_is_valid_code_11 _______________________________________________________________________________ 
+
+    def test_is_valid_code_11():
+>       assert is_valid_code(123*2)
+               ^^^^^^^^^^^^^^^^^^^^
+
+qa-122\test_parking.py:27:
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _  
+
+
+    def is_valid_code(code):
+>       if len(code)< min_len:
+           ^^^^^^^^^
+E       TypeError: object of type 'int' has no len()
+
+qa-122\parking.py:14: TypeError
+============================================================================= short test summary info ============================================================================== 
+=========================================================================== 1 failed, 7 passed in 0.07s ============================================================================ 
+PS C:\Users\S7-8\Desktop> pytest
+=============================================================================== test session starts ================================================================================ 
+platform win32 -- Python 3.14.4, pytest-9.2.0, pluggy-1.7.0
+rootdir: C:\Users\S7-8\Desktop
+collected 8 items                                                                                                                                                                    
+
+qa-122\test_parking.py ........                                                                                                                                               [100%] 
+
+================================================================================ 8 passed in 0.03s ================================================================================= 
+PS C:\Users\S7-8\Desktop> pytest
+=============================================================================== test session starts ================================================================================
+platform win32 -- Python 3.14.4, pytest-9.2.0, pluggy-1.7.0
+rootdir: C:\Users\S7-8\Desktop
+collected 14 items
+
+qa-122\test_parking.py .......FFFFFFF                                                                                                                                         [100%]
+
+===================================================================================== FAILURES ===================================================================================== 
+______________________________________________________________________________ test_is_valid_code_11 _______________________________________________________________________________ 
+
+    def test_is_valid_code_11():
+>       assert is_valid_code(a)
+E       assert False
+E        +  where False = is_valid_code([1, 2, 3, 4, 5, 6, ...])
+
+qa-122\test_parking.py:27: AssertionError
+______________________________________________________________________________ test_is_valid_code_12 _______________________________________________________________________________ 
+
+    def test_is_valid_code_12():
+>       assert is_valid_code(a[:])
+E       assert False
+E        +  where False = is_valid_code([1, 2, 3, 4, 5, 6, ...])
+
+qa-122\test_parking.py:30: AssertionError
+______________________________________________________________________________ test_is_valid_code_13 _______________________________________________________________________________ 
+
+    def test_is_valid_code_13():
+>       assert is_valid_code(a)
+E       assert False
+E        +  where False = is_valid_code([1, 2, 3, 4, 5, 6, ...])
+
+qa-122\test_parking.py:33: AssertionError
+______________________________________________________________________________ test_is_valid_code_14 _______________________________________________________________________________ 
+
+    def test_is_valid_code_14():
+>       assert is_valid_code(a)
+E       assert False
+E        +  where False = is_valid_code([1, 2, 3, 4, 5, 6, ...])
+
+qa-122\test_parking.py:36: AssertionError
+______________________________________________________________________________ test_is_valid_code_15 _______________________________________________________________________________ 
+
+    def test_is_valid_code_15():
+>       assert is_valid_code(a)
+E       assert False
+E        +  where False = is_valid_code([1, 2, 3, 4, 5, 6, ...])
+
+qa-122\test_parking.py:39: AssertionError
+______________________________________________________________________________ test_is_valid_code_16 _______________________________________________________________________________ 
+
+    def test_is_valid_code_16():
+>       assert is_valid_code(a)
+E       assert False
+E        +  where False = is_valid_code([1, 2, 3, 4, 5, 6, ...])
+
+qa-122\test_parking.py:42: AssertionError
+______________________________________________________________________________ test_is_valid_code_17 _______________________________________________________________________________ 
+
+    def test_is_valid_code_17():
+>       assert is_valid_code(a)
+E       assert False
+E        +  where False = is_valid_code([1, 2, 3, 4, 5, 6, ...])
+qa-122\test_parking.py:45: AssertionError
+============================================================================= short test summary info ============================================================================== 
+FAILED qa-122/test_parking.py::test_is_valid_code_11 - assert False
+FAILED qa-122/test_parking.py::test_is_valid_code_12 - assert False
+FAILED qa-122/test_parking.py::test_is_valid_code_13 - assert False
+FAILED qa-122/test_parking.py::test_is_valid_code_14 - assert False
+FAILED qa-122/test_parking.py::test_is_valid_code_15 - assert False
+FAILED qa-122/test_parking.py::test_is_valid_code_16 - assert False
+=========================================================================== 7 failed, 7 passed in 0.09s ============================================================================ 
+PS C:\Users\S7-8\Desktop> pytest
+=============================================================================== test session starts ================================================================================ 
+platform win32 -- Python 3.14.4, pytest-9.2.0, pluggy-1.7.0
+rootdir: C:\Users\S7-8\Desktop
+collected 14 items                                                                                                                                                                   
+
+qa-122\test_parking.py ..............                                                                                                                                         [100%] 
+
+================================================================================ 14 passed in 0.03s ================================================================================ 
+PS C:\Users\S7-8\Desktop> pytest
+=============================================================================== test session starts ================================================================================
+platform win32 -- Python 3.14.4, pytest-9.2.0, pluggy-1.7.0
+rootdir: C:\Users\S7-8\Desktop
+collected 14 items
+
+qa-122\test_parking.py .........F....                                                                                                                                         [100%]
+
+===================================================================================== FAILURES ===================================================================================== 
+
+    def test_is_valid_code_13():
+>       assert is_valid_code(b)
+E       AssertionError: assert False
+E        +  where False = is_valid_code('asdfghjklr')
+
+qa-122\test_parking.py:34: AssertionError
+============================================================================= short test summary info ============================================================================== 
+FAILED qa-122/test_parking.py::test_is_valid_code_13 - AssertionError: assert False
+=========================================================================== 1 failed, 13 passed in 0.07s =========================================================================== 
+PS C:\Users\S7-8\Desktop> pytest
+=============================================================================== test session starts ================================================================================
+platform win32 -- Python 3.14.4, pytest-9.2.0, pluggy-1.7.0
+rootdir: C:\Users\S7-8\Desktop
+collected 14 items                                                                                                                                                                   
+
+qa-122\test_parking.py .........F....                                                                                                                                         [100%]
+
+===================================================================================== FAILURES ===================================================================================== 
+
+    def test_is_valid_code_13():
+>       assert is_valid_code(b)
+E       AssertionError: assert False
+E        +  where False = is_valid_code(['asdfghjklr'])
+
+qa-122\test_parking.py:34: AssertionError
+============================================================================= short test summary info ============================================================================== 
+=========================================================================== 1 failed, 13 passed in 0.07s =========================================================================== 
+PS C:\Users\S7-8\Desktop> pytest
+=============================================================================== test session starts ================================================================================ 
+platform win32 -- Python 3.14.4, pytest-9.2.0, pluggy-1.7.0
+rootdir: C:\Users\S7-8\Desktop
+collected 14 items                                                                                                                                                                   
+
+qa-122\test_parking.py ..............                                                                                                                                         [100%] 
+================================================================================ 14 passed in 0.03s ================================================================================ 
+PS C:\Users\S7-8\Desktop> pytest
+=============================================================================== test session starts ================================================================================ 
+platform win32 -- Python 3.14.4, pytest-9.2.0, pluggy-1.7.0
+rootdir: C:\Users\S7-8\Desktop
+collected 14 items                                                                                                                                                                   
+
+qa-122\test_parking.py ..............                                                                                                                                         [100%] 
+================================================================================ 14 passed in 0.03s ================================================================================ 
+PS C:\Users\S7-8\Desktop> pytest
+=============================================================================== test session starts ================================================================================ 
+platform win32 -- Python 3.14.4, pytest-9.2.0, pluggy-1.7.0
+rootdir: C:\Users\S7-8\Desktop
+collected 14 items                                                                                                                                                                   
+
+qa-122\test_parking.py ..............                                                                                                                                         [100%] 
+
+================================================================================ 14 passed in 0.03s ================================================================================ 
+PS C:\Users\S7-8\Desktop> pytest
+=============================================================================== test session starts ================================================================================
+platform win32 -- Python 3.14.4, pytest-9.2.0, pluggy-1.7.0
+rootdir: C:\Users\S7-8\Desktop
+collected 14 items                                                                                                                                                                   
+
+qa-122\test_parking.py .......FFFFFFF                                                                                                                                         [100%]
+
+===================================================================================== FAILURES ===================================================================================== 
+______________________________________________________________________________ test_is_valid_code_11 _______________________________________________________________________________ 
+
+    def test_is_valid_code_11():
+>       assert is_valid_code(a)
+E       AssertionError: assert False
+E        +  where False = is_valid_code([1, 2, 3, 4, 5, '', ...])
+
+qa-122\test_parking.py:27: AssertionError
+______________________________________________________________________________ test_is_valid_code_12 _______________________________________________________________________________ 
+
+    def test_is_valid_code_12():
+>       assert is_valid_code(a[:])
+E       AssertionError: assert False
+E        +  where False = is_valid_code([1, 2, 3, 4, 5, '', ...])
+
+qa-122\test_parking.py:30: AssertionError
+______________________________________________________________________________ test_is_valid_code_13 _______________________________________________________________________________ 
+
+    def test_is_valid_code_13():
+>       assert is_valid_code(a)
+E       AssertionError: assert False
+E        +  where False = is_valid_code([1, 2, 3, 4, 5, '', ...])
+
+qa-122\test_parking.py:33: AssertionError
+______________________________________________________________________________ test_is_valid_code_14 _______________________________________________________________________________ 
+
+    def test_is_valid_code_14():
+>       assert is_valid_code(a)
+E       AssertionError: assert False
+E        +  where False = is_valid_code([1, 2, 3, 4, 5, '', ...])
+
+qa-122\test_parking.py:36: AssertionError
+______________________________________________________________________________ test_is_valid_code_15 _______________________________________________________________________________ 
+
+    def test_is_valid_code_15():
+>       assert is_valid_code(a)
+E       AssertionError: assert False
+E        +  where False = is_valid_code([1, 2, 3, 4, 5, '', ...])
+
+qa-122\test_parking.py:39: AssertionError
+______________________________________________________________________________ test_is_valid_code_16 _______________________________________________________________________________ 
+
+    def test_is_valid_code_16():
+>       assert is_valid_code(a)
+E       AssertionError: assert False
+E        +  where False = is_valid_code([1, 2, 3, 4, 5, '', ...])
+
+qa-122\test_parking.py:42: AssertionError
+______________________________________________________________________________ test_is_valid_code_17 _______________________________________________________________________________ 
+
+    def test_is_valid_code_17():
+>       assert is_valid_code(a)
+E       AssertionError: assert False
+E        +  where False = is_valid_code([1, 2, 3, 4, 5, '', ...])
+qa-122\test_parking.py:45: AssertionError
+============================================================================= short test summary info ============================================================================== 
+FAILED qa-122/test_parking.py::test_is_valid_code_11 - AssertionError: assert False
+FAILED qa-122/test_parking.py::test_is_valid_code_12 - AssertionError: assert False
+FAILED qa-122/test_parking.py::test_is_valid_code_13 - AssertionError: assert False
+FAILED qa-122/test_parking.py::test_is_valid_code_14 - AssertionError: assert False
+FAILED qa-122/test_parking.py::test_is_valid_code_15 - AssertionError: assert False
+FAILED qa-122/test_parking.py::test_is_valid_code_16 - AssertionError: assert False
+=========================================================================== 7 failed, 7 passed in 0.09s ============================================================================ 
+PS C:\Users\S7-8\Desktop> pytest
+=============================================================================== test session starts ================================================================================ 
+platform win32 -- Python 3.14.4, pytest-9.2.0, pluggy-1.7.0
+rootdir: C:\Users\S7-8\Desktop
+collected 14 items                                                                                                                                                                   
+
+qa-122\test_parking.py ..............                                                                                                                                         [100%] 
+
+================================================================================ 14 passed in 0.06s ================================================================================ 
+PS C:\Users\S7-8\Desktop> pytest
+=============================================================================== test session starts ================================================================================
+platform win32 -- Python 3.14.4, pytest-9.2.0, pluggy-1.7.0
+rootdir: C:\Users\S7-8\Desktop
+collected 14 items                                                                                                                                                                   
+
+qa-122\test_parking.py ........F.FF..                                                                                                                                         [100%]
+
+===================================================================================== FAILURES ===================================================================================== 
+______________________________________________________________________________ test_is_valid_code_12 _______________________________________________________________________________ 
+
+    def test_is_valid_code_12():
+>       assert is_valid_code()
+               ^^^^^^^^^^^^^^^
+E       TypeError: is_valid_code() missing 1 required positional argument: 'code'
+
+qa-122\test_parking.py:33: TypeError
+______________________________________________________________________________ test_is_valid_code_14 _______________________________________________________________________________ 
+
+    def test_is_valid_code_14():
+>       assert is_valid_code(c)
+E       AssertionError: assert False
+E        +  where False = is_valid_code([1, 2, 3, 4, 5, ' ', ...])
+
+qa-122\test_parking.py:39: AssertionError
+______________________________________________________________________________ test_is_valid_code_15 _______________________________________________________________________________ 
+
+>       assert is_valid_code(d)
+E       AssertionError: assert False
+E        +  where False = is_valid_code([1, 2, 3, 4, 5, ' ', ...])
+
+qa-122\test_parking.py:42: AssertionError
+============================================================================= short test summary info ============================================================================== 
+FAILED qa-122/test_parking.py::test_is_valid_code_12 - TypeError: is_valid_code() missing 1 required positional argument: 'code'
+FAILED qa-122/test_parking.py::test_is_valid_code_14 - AssertionError: assert False
+FAILED qa-122/test_parking.py::test_is_valid_code_15 - AssertionError: assert False
+=========================================================================== 3 failed, 11 passed in 0.08s =========================================================================== 
+PS C:\Users\S7-8\Desktop> pytest
+=============================================================================== test session starts ================================================================================
+platform win32 -- Python 3.14.4, pytest-9.2.0, pluggy-1.7.0
+rootdir: C:\Users\S7-8\Desktop
+collected 14 items
+
+qa-122\test_parking.py ........F.FF..                                                                                                                                         [100%]
+
+===================================================================================== FAILURES ===================================================================================== 
+______________________________________________________________________________ test_is_valid_code_12 _______________________________________________________________________________ 
+
+    def test_is_valid_code_12():
+>       assert is_valid_code()
+               ^^^^^^^^^^^^^^^
+E       TypeError: is_valid_code() missing 1 required positional argument: 'code'
+
+qa-122\test_parking.py:33: TypeError
+______________________________________________________________________________ test_is_valid_code_14 _______________________________________________________________________________ 
+
+    def test_is_valid_code_14():
+>       assert is_valid_code(c)
+E       AssertionError: assert False
+E        +  where False = is_valid_code([1, 2, 3, 4, 5, ' ', ...])
+
+qa-122\test_parking.py:39: AssertionError
+______________________________________________________________________________ test_is_valid_code_15 _______________________________________________________________________________ 
+
+>       assert is_valid_code(d)
+E       AssertionError: assert False
+E        +  where False = is_valid_code([1, 2, 3, 4, 5, ' ', ...])
+
+qa-122\test_parking.py:42: AssertionError
+============================================================================= short test summary info ============================================================================== 
+FAILED qa-122/test_parking.py::test_is_valid_code_12 - TypeError: is_valid_code() missing 1 required positional argument: 'code'
+FAILED qa-122/test_parking.py::test_is_valid_code_14 - AssertionError: assert False
+FAILED qa-122/test_parking.py::test_is_valid_code_15 - AssertionError: assert False
+=========================================================================== 3 failed, 11 passed in 0.08s =========================================================================== 
+PS C:\Users\S7-8\Desktop> pytest
+=============================================================================== test session starts ================================================================================
+platform win32 -- Python 3.14.4, pytest-9.2.0, pluggy-1.7.0
+rootdir: C:\Users\S7-8\Desktop
+collected 14 items
+
+qa-122\test_parking.py ........F.FF..                                                                                                                                         [100%]
+
+===================================================================================== FAILURES ===================================================================================== 
+______________________________________________________________________________ test_is_valid_code_12 _______________________________________________________________________________ 
+
+    def test_is_valid_code_12():
+>       assert is_valid_code(d)
+E       AssertionError: assert False
+E        +  where False = is_valid_code([1, 2, 3, 4, 5, ' ', ...])
+
+qa-122\test_parking.py:33: AssertionError
+______________________________________________________________________________ test_is_valid_code_14 _______________________________________________________________________________ 
+
+    def test_is_valid_code_14():
+>       assert is_valid_code(c)
+E       AssertionError: assert False
+E        +  where False = is_valid_code([1, 2, 3, 4, 5, ' ', ...])
+
+qa-122\test_parking.py:39: AssertionError
+______________________________________________________________________________ test_is_valid_code_15 _______________________________________________________________________________ 
+
+>       assert is_valid_code(d)
+E       AssertionError: assert False
+E        +  where False = is_valid_code([1, 2, 3, 4, 5, ' ', ...])
+
+qa-122\test_parking.py:42: AssertionError
+============================================================================= short test summary info ============================================================================== 
+FAILED qa-122/test_parking.py::test_is_valid_code_12 - AssertionError: assert False
+FAILED qa-122/test_parking.py::test_is_valid_code_14 - AssertionError: assert False
+FAILED qa-122/test_parking.py::test_is_valid_code_15 - AssertionError: assert False
+=========================================================================== 3 failed, 11 passed in 0.07s =========================================================================== 
+PS C:\Users\S7-8\Desktop> pytest
+=============================================================================== test session starts ================================================================================
+platform win32 -- Python 3.14.4, pytest-9.2.0, pluggy-1.7.0
+rootdir: C:\Users\S7-8\Desktop
+collected 14 items
+
+qa-122\test_parking.py ........F.FF..                                                                                                                                         [100%]
+
+===================================================================================== FAILURES ===================================================================================== 
+______________________________________________________________________________ test_is_valid_code_12 _______________________________________________________________________________ 
+
+    def test_is_valid_code_12():
+>       assert is_valid_code(d)
+E       AssertionError: assert False
+E        +  where False = is_valid_code([1, 2, 3, 4, 5, ' ', ...])
+
+qa-122\test_parking.py:33: AssertionError
+______________________________________________________________________________ test_is_valid_code_14 _______________________________________________________________________________ 
+
+    def test_is_valid_code_14():
+>       assert is_valid_code(c-1)
+                             ^^^
+E       TypeError: unsupported operand type(s) for -: 'list' and 'int'
+
+qa-122\test_parking.py:39: TypeError
+______________________________________________________________________________ test_is_valid_code_15 _______________________________________________________________________________ 
+
+>       assert is_valid_code(d)
+E       AssertionError: assert False
+E        +  where False = is_valid_code([1, 2, 3, 4, 5, ' ', ...])
+
+qa-122\test_parking.py:42: AssertionError
+============================================================================= short test summary info ============================================================================== 
+FAILED qa-122/test_parking.py::test_is_valid_code_12 - AssertionError: assert False
+FAILED qa-122/test_parking.py::test_is_valid_code_14 - TypeError: unsupported operand type(s) for -: 'list' and 'int'
+FAILED qa-122/test_parking.py::test_is_valid_code_15 - AssertionError: assert False
+=========================================================================== 3 failed, 11 passed in 0.08s =========================================================================== 
+PS C:\Users\S7-8\Desktop> pytest
+=============================================================================== test session starts ================================================================================
+platform win32 -- Python 3.14.4, pytest-9.2.0, pluggy-1.7.0
+rootdir: C:\Users\S7-8\Desktop
+collected 14 items / 1 error
+
+====================================================================================== ERRORS ======================================================================================
+_____________________________________________________________________ ERROR collecting qa-122/test_discount.py _____________________________________________________________________ 
+ImportError while importing test module 'C:\Users\S7-8\Desktop\qa-122\test_discount.py'.
+Hint: make sure your test modules/packages have valid Python names.
+..\AppData\Local\Programs\Python\Python314\Lib\importlib\__init__.py:88: in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+qa-122\test_discount.py:1: in <module>
+    from parking import member_discount
+E   ImportError: cannot import name 'member_discount' from 'parking' (C:\Users\S7-8\Desktop\qa-122\parking.py)
+============================================================================= short test summary info ============================================================================== 
+ERROR qa-122/test_discount.py
+!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!! Interrupted: 1 error during collection !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!! 
+================================================================================= 1 error in 0.11s ================================================================================= 
+PS C:\Users\S7-8\Desktop> pytest
+=============================================================================== test session starts ================================================================================
+platform win32 -- Python 3.14.4, pytest-9.2.0, pluggy-1.7.0
+rootdir: C:\Users\S7-8\Desktop
+collected 14 items / 1 error
+
+====================================================================================== ERRORS ======================================================================================
+_____________________________________________________________________ ERROR collecting qa-122/test_discount.py _____________________________________________________________________ 
+ImportError while importing test module 'C:\Users\S7-8\Desktop\qa-122\test_discount.py'.
+Hint: make sure your test modules/packages have valid Python names.
+..\AppData\Local\Programs\Python\Python314\Lib\importlib\__init__.py:88: in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+qa-122\test_discount.py:1: in <module>
+    from parking import member_discount
+E   ImportError: cannot import name 'member_discount' from 'parking' (C:\Users\S7-8\Desktop\qa-122\parking.py)
+============================================================================= short test summary info ============================================================================== 
+ERROR qa-122/test_discount.py
+!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!! Interrupted: 1 error during collection !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!! 
+================================================================================= 1 error in 0.10s ================================================================================= 
+PS C:\Users\S7-8\Desktop> pytest
+=============================================================================== test session starts ================================================================================
+platform win32 -- Python 3.14.4, pytest-9.2.0, pluggy-1.7.0
+rootdir: C:\Users\S7-8\Desktop
+collected 14 items / 1 error
+
+====================================================================================== ERRORS ======================================================================================
+_____________________________________________________________________ ERROR collecting qa-122/test_discount.py _____________________________________________________________________ 
+ImportError while importing test module 'C:\Users\S7-8\Desktop\qa-122\test_discount.py'.
+Hint: make sure your test modules/packages have valid Python names.
+..\AppData\Local\Programs\Python\Python314\Lib\importlib\__init__.py:88: in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+qa-122\test_discount.py:1: in <module>
+    from parking import member_discount
+E   ImportError: cannot import name 'member_discount' from 'parking' (C:\Users\S7-8\Desktop\qa-122\parking.py)
+============================================================================= short test summary info ============================================================================== 
+ERROR qa-122/test_discount.py
+!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!! Interrupted: 1 error during collection !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!! 
+================================================================================= 1 error in 0.10s ================================================================================= 
+PS C:\Users\S7-8\Desktop> pytest
+=============================================================================== test session starts ================================================================================
+platform win32 -- Python 3.14.4, pytest-9.2.0, pluggy-1.7.0
+rootdir: C:\Users\S7-8\Desktop
+collected 11 items / 1 error
+
+====================================================================================== ERRORS ======================================================================================
+_____________________________________________________________________ ERROR collecting qa-122/test_discount.py _____________________________________________________________________ 
+ImportError while importing test module 'C:\Users\S7-8\Desktop\qa-122\test_discount.py'.
+Hint: make sure your test modules/packages have valid Python names.
+..\AppData\Local\Programs\Python\Python314\Lib\importlib\__init__.py:88: in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+qa-122\test_discount.py:1: in <module>
+    from parking import member_discount
+E   ImportError: cannot import name 'member_discount' from 'parking' (C:\Users\S7-8\Desktop\qa-122\parking.py)
+============================================================================= short test summary info ============================================================================== 
+ERROR qa-122/test_discount.py
+!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!! Interrupted: 1 error during collection !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!! 
+================================================================================= 1 error in 0.10s ================================================================================= 
+PS C:\Users\S7-8\Desktop> pytest
+=============================================================================== test session starts ================================================================================
+platform win32 -- Python 3.14.4, pytest-9.2.0, pluggy-1.7.0
+rootdir: C:\Users\S7-8\Desktop
+collected 11 items / 1 error
+
+====================================================================================== ERRORS ======================================================================================
+_____________________________________________________________________ ERROR collecting qa-122/test_discount.py _____________________________________________________________________ 
+ImportError while importing test module 'C:\Users\S7-8\Desktop\qa-122\test_discount.py'.
+Hint: make sure your test modules/packages have valid Python names.
+..\AppData\Local\Programs\Python\Python314\Lib\importlib\__init__.py:88: in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+qa-122\test_discount.py:1: in <module>
+E   ImportError: cannot import name 'member_discount' from 'parking' (C:\Users\S7-8\Desktop\qa-122\parking.py)
+============================================================================= short test summary info ============================================================================== 
+ERROR qa-122/test_discount.py
+!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!! Interrupted: 1 error during collection !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!! 
+================================================================================= 1 error in 0.10s ================================================================================= 
+PS C:\Users\S7-8\Desktop> & "C:/Program Files/mingw64/bin/python.exe" c:/Users/S7-8/Desktop/qa-122/test_discount.py
+Traceback (most recent call last):
+  File "c:\Users\S7-8\Desktop\qa-122\test_discount.py", line 1, in <module>
+    from parking import member_discount
+ImportError: cannot import name 'member_discount' from 'parking' (c:\Users\S7-8\Desktop\qa-122\parking.py)
+PS C:\Users\S7-8\Desktop> pytest
+=============================================================================== test session starts ================================================================================
+platform win32 -- Python 3.14.4, pytest-9.2.0, pluggy-1.7.0
+rootdir: C:\Users\S7-8\Desktop
+collected 11 items / 1 error
+
+====================================================================================== ERRORS ======================================================================================
+_____________________________________________________________________ ERROR collecting qa-122/test_discount.py _____________________________________________________________________ 
+ImportError while importing test module 'C:\Users\S7-8\Desktop\qa-122\test_discount.py'.
+Hint: make sure your test modules/packages have valid Python names.
+..\AppData\Local\Programs\Python\Python314\Lib\importlib\__init__.py:88: in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+qa-122\test_discount.py:1: in <module>
+    from parking import member_discount
+E   ImportError: cannot import name 'member_discount' from 'parking' (C:\Users\S7-8\Desktop\qa-122\parking.py)
+============================================================================= short test summary info ============================================================================== 
+ERROR qa-122/test_discount.py
+!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!! Interrupted: 1 error during collection !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!! 
+================================================================================= 1 error in 0.10s ================================================================================= 
+PS C:\Users\S7-8\Desktop> pytest
+=============================================================================== test session starts ================================================================================
+platform win32 -- Python 3.14.4, pytest-9.2.0, pluggy-1.7.0
+rootdir: C:\Users\S7-8\Desktop
+collected 11 items / 1 error
+
+====================================================================================== ERRORS ======================================================================================
+_____________________________________________________________________ ERROR collecting qa-122/test_discount.py _____________________________________________________________________ 
+ImportError while importing test module 'C:\Users\S7-8\Desktop\qa-122\test_discount.py'.
+Hint: make sure your test modules/packages have valid Python names.
+..\AppData\Local\Programs\Python\Python314\Lib\importlib\__init__.py:88: in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+qa-122\test_discount.py:1: in <module>
+    from parking import member_discount
+E   ImportError: cannot import name 'member_discount' from 'parking' (C:\Users\S7-8\Desktop\qa-122\parking.py)
+============================================================================= short test summary info ============================================================================== 
+ERROR qa-122/test_discount.py
+!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!! Interrupted: 1 error during collection !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!! 
+================================================================================= 1 error in 0.09s ================================================================================= 
+PS C:\Users\S7-8\Desktop> pytest
+=============================================================================== test session starts ================================================================================
+platform win32 -- Python 3.14.4, pytest-9.2.0, pluggy-1.7.0
+rootdir: C:\Users\S7-8\Desktop
+collected 11 items / 1 error
+
+====================================================================================== ERRORS ======================================================================================
+_____________________________________________________________________ ERROR collecting qa-122/test_discount.py _____________________________________________________________________ 
+ImportError while importing test module 'C:\Users\S7-8\Desktop\qa-122\test_discount.py'.
+Hint: make sure your test modules/packages have valid Python names.
+..\AppData\Local\Programs\Python\Python314\Lib\importlib\__init__.py:88: in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+qa-122\test_discount.py:1: in <module>
+    from parking import member_discount
+E   ImportError: cannot import name 'member_discount' from 'parking' (C:\Users\S7-8\Desktop\qa-122\parking.py)
+============================================================================= short test summary info ============================================================================== 
+ERROR qa-122/test_discount.py
+!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!! Interrupted: 1 error during collection !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!! 
+================================================================================= 1 error in 0.09s ================================================================================= 
+PS C:\Users\S7-8\Desktop> pytest
+=============================================================================== test session starts ================================================================================
+platform win32 -- Python 3.14.4, pytest-9.2.0, pluggy-1.7.0
+rootdir: C:\Users\S7-8\Desktop
+collected 11 items / 1 error
+
+====================================================================================== ERRORS ======================================================================================
+_____________________________________________________________________ ERROR collecting qa-122/test_discount.py _____________________________________________________________________ 
+ImportError while importing test module 'C:\Users\S7-8\Desktop\qa-122\test_discount.py'.
+Hint: make sure your test modules/packages have valid Python names.
+..\AppData\Local\Programs\Python\Python314\Lib\importlib\__init__.py:88: in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+qa-122\test_discount.py:1: in <module>
+    from parking import member_discount
+E   ImportError: cannot import name 'member_discount' from 'parking' (C:\Users\S7-8\Desktop\qa-122\parking.py)
+============================================================================= short test summary info ============================================================================== 
+ERROR qa-122/test_discount.py
+!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!! Interrupted: 1 error during collection !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!! 
+================================================================================= 1 error in 0.10s ================================================================================= 
+PS C:\Users\S7-8\Desktop> pytest
+=============================================================================== test session starts ================================================================================
+platform win32 -- Python 3.14.4, pytest-9.2.0, pluggy-1.7.0
+rootdir: C:\Users\S7-8\Desktop
+collected 11 items / 1 error
+
+====================================================================================== ERRORS ======================================================================================
+_____________________________________________________________________ ERROR collecting qa-122/test_discount.py _____________________________________________________________________ 
+ImportError while importing test module 'C:\Users\S7-8\Desktop\qa-122\test_discount.py'.
+Hint: make sure your test modules/packages have valid Python names.
+..\AppData\Local\Programs\Python\Python314\Lib\importlib\__init__.py:88: in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+qa-122\test_discount.py:1: in <module>
+    from parking import member_discount
+E   ImportError: cannot import name 'member_discount' from 'parking' (C:\Users\S7-8\Desktop\qa-122\parking.py)
+============================================================================= short test summary info ============================================================================== 
+ERROR qa-122/test_discount.py
+!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!! Interrupted: 1 error during collection !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!! 
+================================================================================= 1 error in 0.10s ================================================================================= 
+PS C:\Users\S7-8\Desktop> pytest
+=============================================================================== test session starts ================================================================================
+platform win32 -- Python 3.14.4, pytest-9.2.0, pluggy-1.7.0
+rootdir: C:\Users\S7-8\Desktop
+collected 11 items
+
+qa-122\test_parking.py ........F.F                                                                                                                                            [100%]
+
+===================================================================================== FAILURES ===================================================================================== 
+______________________________________________________________________________ test_is_valid_code_12 _______________________________________________________________________________ 
+
+    def test_is_valid_code_12():
+>       assert is_valid_code("123456789") is True
+E       AssertionError: assert False is True
+E        +  where False = is_valid_code('123456789')
+
+qa-122\test_parking.py:30: AssertionError
+______________________________________________________________________________ test_is_valid_code_14 _______________________________________________________________________________ 
+    def test_is_valid_code_14():
+>       assert is_valid_code("abcdefghi1") is True
+E       AssertionError: assert False is True
+E        +  where False = is_valid_code('abcdefghi1')
+
+qa-122\test_parking.py:36: AssertionError
+============================================================================= short test summary info ============================================================================== 
+FAILED qa-122/test_parking.py::test_is_valid_code_12 - AssertionError: assert False is True
+=========================================================================== 2 failed, 9 passed in 0.07s ============================================================================ 
+PS C:\Users\S7-8\Desktop> pytest
+=============================================================================== test session starts ================================================================================ 
+platform win32 -- Python 3.14.4, pytest-9.2.0, pluggy-1.7.0
+rootdir: C:\Users\S7-8\Desktop
+collected 13 items                                                                                                                                                                   
+
+qa-122\test_parking.py .............                                                                                                                                          [100%] 
+=============================================================================== test session starts ================================================================================ 
+platform win32 -- Python 3.14.4, pytest-9.2.0, pluggy-1.7.0
+rootdir: C:\Users\S7-8\Desktop
+collected 13 items                                                                                                                                                                   
+
+qa-122\test_parking.py .............                                                                                                                                          [100%] 
+
+================================================================================ 13 passed in 0.03s ================================================================================ 
+PS C:\Users\S7-8\Desktop> & "C:/Program Files/mingw64/bin/python.exe" c:/Users/S7-8/Desktop/qa-122/test_discount.py
+PS C:\Users\S7-8\Desktop> pytest
+=============================================================================== test session starts ================================================================================ 
+platform win32 -- Python 3.14.4, pytest-9.2.0, pluggy-1.7.0
+rootdir: C:\Users\S7-8\Desktop
+collected 13 items                                                                                                                                                                   
+
+qa-122\test_parking.py .............                                                                                                                                          [100%] 
+================================================================================ 13 passed in 0.03s ================================================================================ 
+PS C:\Users\S7-8\Desktop> pytest
+=============================================================================== test session starts ================================================================================ 
+platform win32 -- Python 3.14.4, pytest-9.2.0, pluggy-1.7.0
+rootdir: C:\Users\S7-8\Desktop
+collected 13 items                                                                                                                                                                   
+
+qa-122\test_parking.py .............                                                                                                                                          [100%] 
+
+================================================================================ 13 passed in 0.03s ================================================================================ 
+PS C:\Users\S7-8\Desktop> pytest
+=============================================================================== test session starts ================================================================================
+platform win32 -- Python 3.14.4, pytest-9.2.0, pluggy-1.7.0
+rootdir: C:\Users\S7-8\Desktop
+collected 13 items
+
+qa-122\test_parking.py .............                                                                                                                                          [100%] 
+
+================================================================================ 13 passed in 0.03s ================================================================================ 
+PS C:\Users\S7-8\Desktop> 
